@@ -1,0 +1,9 @@
+{
+  "name": "bay-burgers-redwood-city-site",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

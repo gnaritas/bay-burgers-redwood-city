@@ -1,0 +1,117 @@
+/* Bay Burgers — Redwood City CA — template v2, 2026-12-12 (t_a66f62cd)
+   Identity: bay navy + bun gold + cream; smash-burger diner bold, family-run warmth. */
+:root{
+  --navy:#0e2f44; --navy-2:#0a2436; --navy-3:#153c55;
+  --gold:#f0b13c; --gold-2:#dd9a22; --gold-3:#ffd479;
+  --cream:#fbf5e9; --cream-2:#f3ead6;
+  --ink:#241b10; --ink-2:#5f5341;
+  --red:#cf4a2d;
+  --sans:"Avenir Next","Trebuchet MS","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;font-size:16.5px}
+img{max-width:100%}
+a{color:var(--navy-3)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--ink);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+.top{background:var(--navy);color:var(--cream);position:sticky;top:0;z-index:50;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.topwrap{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--cream);text-decoration:none}
+.brand .mark{width:30px;height:30px;flex:0 0 auto}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:8px;font-size:.92rem;font-weight:600}
+.nav a:hover{background:var(--navy-3)}
+.nav a.on{background:var(--gold);color:var(--ink)}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:10px 18px;font-weight:800;text-decoration:none;font-size:.98rem}
+.btn:hover{background:var(--gold-2);border-color:var(--gold-2)}
+.btn-ghost{background:transparent;color:var(--cream);border-color:rgba(251,245,233,.55)}
+.btn-ghost:hover{background:rgba(251,245,233,.12);border-color:var(--cream)}
+.btn-blue{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.btn-blue:hover{background:var(--navy-2);border-color:var(--navy-2)}
+.top .btn{padding:8px 14px;font-size:.9rem}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 58%,#081c2b 100%);color:var(--cream);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -46% -10%;height:70%;background:radial-gradient(ellipse at center,rgba(240,177,60,.16),transparent 62%);pointer-events:none}
+.heroinner{max-width:1060px;margin:0 auto;padding:64px 18px 58px;position:relative;z-index:2}
+.openline{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;padding:6px 12px;border-radius:999px;font-size:.86rem;letter-spacing:.04em;text-transform:uppercase}
+.kicker{color:var(--gold-3);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:18px 0 6px}
+.hero h1{font-size:clamp(2.5rem,7vw,4.3rem);line-height:1.02;margin:0 0 14px;font-weight:900;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lede{max-width:640px;font-size:1.13rem;color:#e9e2d2;margin:0 0 24px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+/* fact strip */
+.strip{background:var(--gold);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-top:16px;padding-bottom:16px}
+.stats div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.stats b{font-size:1.02rem;font-weight:900}
+.stats span{font-size:.85rem;color:#4c3a12}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* sections */
+.sect{padding:52px 0}
+.sect h2{font-size:1.75rem;margin:0 0 8px;font-weight:900;letter-spacing:.01em}
+.sect .sub{color:var(--ink-2);max-width:680px;margin:0 0 26px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.cards3{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e7dcc4;border-radius:14px;padding:20px;box-shadow:0 1px 0 rgba(36,27,16,.05)}
+.card h3{margin:0 0 8px;font-size:1.14rem;font-weight:900}
+.card p{margin:0 0 10px;color:var(--ink-2);font-size:.95rem}
+.more{font-weight:800;text-decoration:none;color:var(--red)}
+.more:hover{text-decoration:underline}
+.price{display:inline-block;background:var(--cream-2);border:1px solid #e2d5b8;border-radius:8px;padding:2px 9px;font-weight:800;font-size:.9rem;margin-right:6px}
+
+/* story band */
+.band{background:var(--navy);color:var(--cream)}
+.band .sub{color:#d8d2c2}
+.band h2{color:var(--cream)}
+
+/* FAQ */
+.faq{max-width:760px}
+.faq details{background:#fff;border:1px solid #e7dcc4;border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:800;cursor:pointer}
+.faq details p{margin:10px 0 0;color:var(--ink-2)}
+
+/* menu page */
+.mwrap{max-width:860px;margin:0 auto;padding:46px 18px}
+.mblock{background:#fff;border:1px solid #e7dcc4;border-radius:14px;padding:22px;margin-bottom:18px}
+.mblock h2{margin:0 0 4px;font-size:1.3rem;font-weight:900}
+.mblock .note{color:var(--ink-2);font-size:.92rem;margin:0 0 14px}
+.mrow{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px dashed #e2d5b8}
+.mrow:first-of-type{border-top:0}
+.mrow b{font-weight:800}
+.mrow .p{font-weight:900;color:var(--red);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{background:var(--cream-2);border:1px solid #e2d5b8;border-radius:999px;padding:6px 12px;font-size:.88rem;font-weight:700}
+
+/* utility pages */
+.util{max-width:640px;margin:0 auto;padding:70px 18px;text-align:center}
+.util h1{font-size:2rem;margin:0 0 12px;font-weight:900}
+.util p{color:var(--ink-2)}
+
+/* contact */
+.cwrap{max-width:1060px;margin:0 auto;padding:46px 18px;display:grid;grid-template-columns:1.15fr .85fr;gap:26px}
+@media(max-width:860px){.cwrap{grid-template-columns:1fr}}
+.cform,.info{background:#fff;border:1px solid #e7dcc4;border-radius:14px;padding:22px}
+.cform label{display:block;font-weight:800;font-size:.9rem;margin:14px 0 5px}
+.cform input,.cform textarea,.cform select{width:100%;padding:10px 12px;border:1.5px solid #d9cba9;border-radius:9px;font:inherit;background:var(--cream)}
+.cform textarea{min-height:110px;resize:vertical}
+.cform .btn{margin-top:16px}
+.info h2{margin:0 0 10px;font-size:1.25rem;font-weight:900}
+.info p{margin:0 0 14px;color:var(--ink-2);font-size:.95rem}
+.info strong{color:var(--ink)}
+.mapbox{border-radius:12px;overflow:hidden;border:1px solid #e7dcc4;height:260px}
+.mapbox iframe{width:100%;height:100%;border:0;display:block}
+
+/* footer */
+.foot{background:var(--navy-2);color:#cfd8de;margin-top:30px}
+.footgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-top:34px;padding-bottom:22px}
+@media(max-width:760px){.footgrid{grid-template-columns:1fr}}
+.foot b{color:var(--cream)}
+.foot a{color:var(--gold-3)}
+.footline{border-top:1px solid rgba(251,245,233,.14);margin:0;padding:14px 18px;text-align:center;font-size:.85rem;color:#9fb0ba}

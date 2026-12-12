@@ -1,0 +1,50 @@
+{
+ "slug": "bay-burgers-redwood-city",
+ "biz": "Bay Burgers",
+ "detail_name": "Bay Burgers",
+ "matched_name": "Bay Burgers",
+ "matched_addr": "976 Woodside Rd, Redwood City, CA 94061",
+ "fid": "0x808fa396ff1c7ff5:0x48897d61b82fb5c9",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-12T04:50:09-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyGrE-HIDJTENDhfPPuVls_PXgzHce1Dz9rDJ2jK-Bdirzvt0ATQA4AhSxTbRl8sx390Tnjpa__8nCFzTtwkWIYl_5mKrUhZ8eSUKP8zAlyu3Ot6niBIG2VLgzpt0jX2jBtbgfz_9ki-3B=w900-h675-p-k-no",
+   "bytes": 134322,
+   "w": 900,
+   "h": 675,
+   "sha256": "13ff217216895ee7",
+   "alt": "Bay Burgers storefront sign at 976 Woodside Rd, Redwood City"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLezc4OBlJGWmnLdZc9PKbOZWLsCSbDJhYcBFNFjcDlUUxhlcuiKYSXQ5VrhmPcNkXDHPR3T-CLn-zaAEA0SFo7k51V1ul25gsiHbG44KVp4gdrfP2WS5RuDZtjCC4TArnvQBIm3yb17CotD=w900-h675-p-k-no",
+   "bytes": 198152,
+   "w": 900,
+   "h": 675,
+   "sha256": "da4a697ab2ee2d91",
+   "alt": "Inside Bay Burgers \u2014 neon burger sign over the counter"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctsRYw8HkNRVu1hW-T8Ai-If2k5EqxCxz3CEB0wEm7M7Af6MFAMwIkgpuDu_4UC1T_B_pVCS4Fmnvp6dzS2X5OEOpJLaxqZBzbdKbJ3nGkq9VoUdOSXblhqj0oT6CrVoWsT_ZTlQ=w900-h675-p-k-no",
+   "bytes": 132976,
+   "w": 900,
+   "h": 675,
+   "sha256": "084a1d465f49922d",
+   "alt": "Loaded fries, smashburger, agua fresca and milkshake on the table"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8IWZZOElTVuCZIPImqd5CkZ6YVgE-fs1jSk-3IRj3cqtpCYZLToWF4fweEubmkGequ5Gabbvla3uOyg08rL8SyXu6qdPD214qPW38AShCaGcrx0Mz7bg2BuqV_vLx7NtQYPP5usfvUDs=w900-h675-p-k-no",
+   "bytes": 187667,
+   "w": 900,
+   "h": 675,
+   "sha256": "90b91663b5df80ee",
+   "alt": "Smashburger and fries in checkered paper on a bay-burgers tray"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
