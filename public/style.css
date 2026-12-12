@@ -10,7 +10,8 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;font-size:16.5px}
+body{margin:0;font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;font-size:16.5px;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
 img{max-width:100%}
 a{color:var(--navy-3)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
